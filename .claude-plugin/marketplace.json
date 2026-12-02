@@ -1,0 +1,18 @@
+{
+  "name": "mr-hazem",
+  "owner": {
+    "name": "Aya Nabil",
+    "url": "https://github.com/1AyaNabil1"
+  },
+  "metadata": {
+    "description": "mr-hazem: explanations that people actually read, as short PDFs with pictures."
+  },
+  "plugins": [
+    {
+      "name": "mr-hazem",
+      "source": "./",
+      "description": "Explain any plan, pull request, issue or design as a simple-text PDF with diagrams: the big idea first, one picture, one example with numbers, what it does not do, and how sure the author is.",
+      "category": "productivity"
+    }
+  ]
+}

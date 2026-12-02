@@ -1,0 +1,13 @@
+{
+  "name": "mr-hazem",
+  "version": "1.0.0",
+  "description": "Explain any plan, pull request, issue or design as a simple-text PDF with diagrams: the big idea first, one picture, one example with numbers, what it does not do, and how sure the author is.",
+  "author": {
+    "name": "Aya Nabil",
+    "url": "https://github.com/1AyaNabil1"
+  },
+  "homepage": "https://github.com/1AyaNabil1/mr-hazem",
+  "repository": "https://github.com/1AyaNabil1/mr-hazem",
+  "license": "MIT",
+  "keywords": ["explain", "pdf", "documentation", "learning", "diagrams", "code-review"]
+}
